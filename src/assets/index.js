@@ -1,0 +1,9 @@
+export { default as Boton } from "./boton-fdlc.png";
+export { default as CapiPNG } from "./capi.png";
+export { default as FDLC2026 } from "./FDLC-2026.png";
+export { default as FondoLogin } from "./fondo_login.png";
+export { default as FondoRuleta } from "./fondo-ruleta-1.png";
+export { default as Forma1tamañooriginal } from "./forma-1-tamaño-original.png";
+export { default as Forma1 } from "./forma-1.png";
+export { default as Forma2tamañooriginal } from "./forma-2-tamaño-original.png";
+export { default as Forma2 } from "./forma-2.png";
