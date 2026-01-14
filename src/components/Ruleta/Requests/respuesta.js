@@ -1,5 +1,5 @@
 import { isAxiosError } from "axios";
-import { axios } from "../../utils/axios";
+import { axios } from "@/utils/axios";
 
 //lee el id y lo manda 
 
